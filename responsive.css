@@ -1,0 +1,8 @@
+@media (max-width: 375px){
+    .second-background,
+    .first-background{
+        display: none;
+    }
+    
+}
+
